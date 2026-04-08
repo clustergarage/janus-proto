@@ -2,6 +2,8 @@ syntax = "proto3";
 
 package janus;
 
+option go_package = "github.com/clustergarage/janus-proto/golang";
+
 service Janusd {
   rpc CreateGuard(JanusdConfig) returns (JanusdHandle) {}
   rpc DestroyGuard(JanusdConfig) returns (Empty) {}
